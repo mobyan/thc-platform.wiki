@@ -33,6 +33,7 @@
 1. python swig
 2. C wiznet library, tcp socket
 3. C ftp server
+4. sqlite
 
 #系统组成
 1. 数据定时采集，crontab启动
