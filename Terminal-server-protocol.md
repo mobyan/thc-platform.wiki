@@ -53,10 +53,10 @@
 * 服务器回复
 ```
 {
-	device: 'xxxxxx',
+	device_id: 'xxxxxx',
 	device_config_id: 'xxxxxx',
 	method: 'push_param',
-	data_config: {
+	data: {
 		'$user_define_key_name': {
 			port: 'AD1',
 			unit: 'x',
