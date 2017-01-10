@@ -6,7 +6,7 @@
 ##基本格式与交互逻辑
 ###采集数据上传格式
 * 采集器发送
-
+```
 {
 	device_id: 'xxxxxx',
 	device_config_id: 'xxxxxx',
@@ -33,19 +33,25 @@
 		...
 	}
 }
+```
 * 服务器回复
+```
 {
 	device_id: 'xxxxxx',
 	method: 'data_uploaded'
 	ts: 1479798416
 }
+```
 ###控制数据请求格式
 * 采集器发送
+```
 {
 	device_id: 'xxxxxx',
 	method: 'pull_param'
 }
+```
 * 服务器回复
+```
 {
 	device: 'xxxxxx',
 	device_config_id: 'xxxxxx',
@@ -73,28 +79,37 @@
 	},
 	ts: 1479798416
 }
+```
 * 采集器回复
+```
 {
 	device: 'xxxxxx',
 	methdo: 'param_updated'
 }
+```
 ###图片数据上传格式
 * 采集器发送
+```
 {
 	device_id: 'xxxxxx',
 	method: 'push_image',
 	size: 2048,
 	acquisition_time: 1479798416
 }
+```
 * 服务器回复
+```
 {
 	device_id: 'xxxxxx',
 	method: 'push_image_ready'
 	ts: 1479798416
 }
+```
 * 采集器发送图片内容，一包512字节，直到发送size==采集器通知的size,完毕后回复
+```
 {
 	device_id: 'xxxxxx',
 	method: 'image_uploaded'
 }
+```
 图片文件保存路径为device_id/acquisition_time.jpg
