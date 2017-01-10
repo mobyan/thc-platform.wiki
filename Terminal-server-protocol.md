@@ -6,6 +6,7 @@
 ##基本格式与交互逻辑
 ###采集数据上传格式
 * 采集器发送
+
 {
 	device_id: 'xxxxxx',
 	device_config_id: 'xxxxxx',
