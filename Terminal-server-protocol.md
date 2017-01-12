@@ -92,7 +92,9 @@
 ```
 {
 	device_id: 'xxxxxx',
+        device_config_id: 'xxxxxx',
 	method: 'push_image',
+        key: 'xxxxxx',
 	size: 2048,
 	acquisition_time: 1479798416
 }
@@ -101,8 +103,6 @@
 ```
 {
 	device_id: 'xxxxxx',
-        device_config_id: 'xxxxxx',
-        key: 'xxxxxx',
 	method: 'push_image_ready'
 	ts: 1479798416
 }
@@ -111,7 +111,15 @@
 ```
 {
 	device_id: 'xxxxxx',
-	method: 'image_uploaded'
+	method: 'image_uploaded',
+	ts: 1479798416
 }
 ```
 图片文件保存路径为device_id/acquisition_time.jpg
+```
+###采集器发送失败服务器统一回复格式
+{
+	device_id: 'xxxxxx',
+	method: 'failed',
+	ts: 
+}
