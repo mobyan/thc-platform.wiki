@@ -101,6 +101,8 @@
 ```
 {
 	device_id: 'xxxxxx',
+        device_config_id: 'xxxxxx',
+        key: 'xxxxxx',
 	method: 'push_image_ready'
 	ts: 1479798416
 }
