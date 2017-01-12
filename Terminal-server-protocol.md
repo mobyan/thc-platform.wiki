@@ -118,8 +118,11 @@
 图片文件保存路径为device_id/acquisition_time.jpg
 ```
 ###采集器发送失败服务器统一回复格式
+* 服务器回复
+```
 {
 	device_id: 'xxxxxx',
 	method: 'failed',
 	ts: 
 }
+```
