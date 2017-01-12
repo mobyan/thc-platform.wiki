@@ -56,7 +56,7 @@
 	device_id: 'xxxxxx',
 	device_config_id: 'xxxxxx',
 	method: 'push_param',
-	data: {
+	config: {
 		'$user_define_key_name': {
 			port: 'AD1',
 			unit: 'x',
