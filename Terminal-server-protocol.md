@@ -71,7 +71,7 @@
 		},
 		...
 	},
-	control:{
+	control: {
 		'img_capture_invl': '* * * * *'// 与crontab的配置格式相同,
 		'img_upload_invl': '* * * * *',
 		'data_capture_invl': '* * * * *',
@@ -123,6 +123,6 @@
 {
 	device_id: 'xxxxxx',
 	method: 'failed',
-	ts: 
+	ts: 1479798416
 }
 ```
