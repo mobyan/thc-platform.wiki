@@ -92,9 +92,9 @@
 ```
 {
 	device_id: 'xxxxxx',
-        device_config_id: 'xxxxxx',
+	device_config_id: 'xxxxxx',
 	method: 'push_image',
-        key: 'xxxxxx',
+	key: 'xxxxxx',
 	size: 2048,
 	acquisition_time: 1479798416
 }
