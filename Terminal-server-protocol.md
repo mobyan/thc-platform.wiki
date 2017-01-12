@@ -83,7 +83,7 @@
 * 采集器回复
 ```
 {
-	device: 'xxxxxx',
+	device_id: 'xxxxxx',
 	methdo: 'param_updated'
 }
 ```
