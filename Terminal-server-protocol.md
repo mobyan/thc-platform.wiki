@@ -121,7 +121,6 @@
 * 服务器回复
 ```
 {
-	device_id: 'xxxxxx',
 	method: 'failed',
 	ts: 1479798416
 }
