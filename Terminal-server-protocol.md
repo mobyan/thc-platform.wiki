@@ -84,7 +84,7 @@
 ```
 {
 	device_id: 'xxxxxx',
-	methdo: 'param_updated'
+	method: 'param_updated'
 }
 ```
 ###图片数据上传格式
