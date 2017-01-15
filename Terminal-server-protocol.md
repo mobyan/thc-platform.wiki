@@ -69,7 +69,7 @@
 			port: 'AD2',
 			unit: 'x',
 			type: 'temperature',
-			desc: '30dep temperature'
+			desc: '30dep temperature',
                         max_v: 100,
                         min_v: 0
 		},
