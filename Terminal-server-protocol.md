@@ -62,16 +62,16 @@
 			unit: 'x',
 			type: 'temperature',
 			desc: '30dep temperature',
-                        max_v: 100,
-                        min_v: 0
+			max_v: 100,
+			min_v: 0
 		},
 		'$user_define_key_name': {
 			port: 'AD2',
 			unit: 'x',
 			type: 'temperature',
 			desc: '30dep temperature',
-                        max_v: 100,
-                        min_v: 0
+			max_v: 100,
+			min_v: 0
 		},
 		...
 	},
