@@ -125,7 +125,6 @@ size代表字节数
 {
 	device_id: 'xxxxxx',
 	method: 'close_connection',
-	ts: 1479798416
 }
 ```
 图片文件保存路径为device_id/acquisition_time.jpg
