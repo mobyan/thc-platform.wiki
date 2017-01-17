@@ -120,6 +120,14 @@ size代表字节数
 	ts: 1479798416
 }
 ```
+*采集器发送完毕了，需要告诉服务器关闭链接
+```
+{
+	device_id: 'xxxxxx',
+	method: 'close_connection',
+	ts: 1479798416
+}
+```
 图片文件保存路径为device_id/acquisition_time.jpg
 
 ### 采集器发送失败服务器统一回复格式
