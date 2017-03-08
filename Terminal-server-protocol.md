@@ -10,6 +10,23 @@
 {
 	device_id: 'xxxxxx',
 	device_config_id: 'xxxxxx',
+	method: 'push_data_size',
+	size: 2048
+}
+```
+* 服务器回复
+```
+{
+	device_id: 'xxxxxx',
+	method: 'push_data_ready'
+	ts: 1479798416
+}
+```
+* 采集器发送数据，超过1024分为多包发送
+```
+{
+	device_id: 'xxxxxx',
+	device_config_id: 'xxxxxx',
 	method: 'push_data',
 	package: {
 		'$acquisition_time': {
