@@ -62,14 +62,16 @@ method:push_image_ready,ts:1479798416
 method:image_uploaded,ts:1479798416
 `
 ### 采集器发送(主动断开)
+`
 method:close_connection
+`
 ## 3.更新配置(暂定)
 ### 采集器发送
 `
 device_id:xxxxxx,device_config_id:xxxxxx,method:pull_param
 `
 ### 服务器回复
-`
+```
 [common]
 device_id=xxx;
 device_config_id=xxx;
@@ -94,4 +96,12 @@ img_capture_invl=xxx;
 img_upload_invl-xxx;
 data_capture_invl=xxx;
 data_upload_invl=xxx;
+```
+### 采集器发送
+`
+method:param_updated
+`
+## 采集器发送失败服务器统一回复格式
+`
+method:failed
 `
