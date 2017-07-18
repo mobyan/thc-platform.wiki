@@ -101,7 +101,7 @@ min_v=xxx;
 `
 method:param_updated
 `
-## 采集器发送失败服务器统一回复格式
+## 4.采集器发送失败服务器统一回复格式
 `
 method:failed,ts:1479798416
 `
