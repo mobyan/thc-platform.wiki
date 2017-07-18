@@ -2,7 +2,7 @@
 
 ### 采集器发送
 `
-device_id:xxxxxx,device_config_id:xxxxxx,method:push_data_size,count:n
+device_id:xxxxxx,device_config_id:xxxxxx,method:push_data,count:n
 `
 
 ### 服务器回复
