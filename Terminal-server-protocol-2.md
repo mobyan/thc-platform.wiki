@@ -14,19 +14,19 @@ method:push_data_ready,ts:1479798416
 package:1
 
 `
-ts:xxx,user_define_key_name_1:xxx
+user_define_key_name_1:xxx,ts:xxx
 `
 
 package:2
 
 `
-ts:xxx,user_define_key_name_2:xxx
+user_define_key_name_2:xxx,ts:xxx
 `
 
 package:3
 
 `
-ts:xxx,user_define_key_name_3:xxx
+user_define_key_name_3:xxx,ts:xxx
 `
 
 ...
@@ -34,7 +34,7 @@ ts:xxx,user_define_key_name_3:xxx
 package:n
 
 `
-ts:xxx,user_define_key_name_n:xxx
+user_define_key_name_n:xxx,ts:xxx
 `
 
 数据发送完毕之后发送 表明所有数据发送完毕
