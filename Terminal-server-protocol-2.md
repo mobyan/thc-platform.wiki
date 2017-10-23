@@ -74,8 +74,7 @@ device_id:xxxxxx,device_config_id:xxxxxx,method:pull_param;
 ```
 [common]
 device_id=xxx;
-device_config_name=xxx;
-ts=xxx;
+device_config_id=xxx;
 [control]
 img_capture_invl=* *;
 img_upload_invl-* *;
