@@ -74,28 +74,13 @@ device_id:xxxxxx,device_config_id:xxxxxx,method:pull_param;
 ```
 [common]
 device_id=xxx;
-device_config_id=xxx;
+device_config_name=xxx;
 ts=xxx;
 [control]
-img_capture_invl=xxx;
-img_upload_invl-xxx;
-data_capture_invl=xxx;
-data_upload_invl=xxx;
-[user_define_key_name_1]
-port=xxx;
-unit=xxx;
-type=xxx;
-desc=xxx;
-max_v=xxx;
-min_v=xxx;
-...
-[user_define_key_name_n]
-port=xxx;
-unit=xxx;
-type=xxx;
-desc=xxx;
-max_v=xxx;
-min_v=xxx;
+img_capture_invl=* *;
+img_upload_invl-* *;
+data_capture_invl=* *;
+data_upload_invl=* *;
  + b'\0x03'
 ```
 ### 采集器发送
