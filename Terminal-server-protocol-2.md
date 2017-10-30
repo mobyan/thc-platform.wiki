@@ -90,3 +90,13 @@ method:param_updated;
 `
 method:failed,ts:1479798416;
 `
+
+## 5.采集器时间同步
+### 采集器发送
+`
+device_id:xxxxxx,device_config_id:xxxxxx,method:update_time;
+`
+### 服务器回复
+`
+method:update_time,ts:1479798416 + b'\0x03'
+`
