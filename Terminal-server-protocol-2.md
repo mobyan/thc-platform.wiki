@@ -100,3 +100,7 @@ device_id:xxxxxx,device_config_id:xxxxxx,method:update_time;
 `
 method:update_time,ts:1479798416 + b'\0x03'
 `
+### 采集器发送
+`
+method:time_updated;
+`
